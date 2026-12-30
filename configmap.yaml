@@ -59,7 +59,7 @@ data:
     </head>
     <body>
       <div class="box">
-        <h1>Hello from OpenShift!</h1>
+        <h1>Hello Hello from OpenShift!</h1>
         <h2>NGINX + Argo CD GitOps Lab</h2>
         <p class="status">Application successfully deployed!</p>
         <p>Environment: OpenShift Lab</p>
