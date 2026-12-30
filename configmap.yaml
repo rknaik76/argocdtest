@@ -1,3 +1,4 @@
+
 apiVersion: v1
 kind: ConfigMap
 metadata:
@@ -8,12 +9,62 @@ metadata:
 data:
   index.html: |
     <!DOCTYPE html>
-    <html>
+    <html lang="en">
     <head>
-      <title>Argo CD OpenShift Lab</title>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>OpenShift ArgoCD Lab</title>
+      <style>
+        * {
+          box-sizing: border-box;
+        }
+
+        body {
+          background: #202938;
+          color: white;
+          font-family: Arial, sans-serif;
+          text-align: center;
+          padding: 100px 20px;
+          margin: 0;
+        }
+
+        .box {
+          background: #34445c;
+          padding: 40px;
+          margin: auto;
+          max-width: 650px;
+          border-radius: 15px;
+          box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+          color: #00d4ff;
+          font-size: 36px;
+        }
+
+        h2 {
+          color: #ffffff;
+        }
+
+        p {
+          color: #d1d5db;
+          font-size: 17px;
+        }
+
+        .status {
+          color: #4ade80;
+          font-weight: bold;
+        }
+      </style>
     </head>
     <body>
-      <h1>Hello Hello from OpenShift!</h1>
-      <h2>Deployed using Argo CD GitOps</h2>
+      <div class="box">
+        <h1>Hello from OpenShift!</h1>
+        <h2>NGINX + Argo CD GitOps Lab</h2>
+        <p class="status">Application successfully deployed!</p>
+        <p>Environment: OpenShift Lab</p>
+        <p>Managed by: Argo CD</p>
+        <p>Platform: Red Hat OpenShift</p>
+      </div>
     </body>
     </html>
