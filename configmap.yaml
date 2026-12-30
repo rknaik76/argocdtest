@@ -3,39 +3,17 @@ kind: ConfigMap
 metadata:
   name: nginx-html
   namespace: nginx-argocd
+  annotations:
+    argocd.argoproj.io/sync-wave: "0"
 data:
   index.html: |
     <!DOCTYPE html>
     <html>
     <head>
-        <title>OpenShift ArgoCD Lab</title>
-        <style>
-            body {
-                background: #202938;
-                color: white;
-                font-family: Arial;
-                text-align: center;
-                padding-top: 100px;
-            }
-            h1 {
-                color: #00d4ff;
-            }
-            .box {
-                background: #34445c;
-                padding: 30px;
-                margin: auto;
-                width: 50%;
-                border-radius: 12px;
-            }
-        </style>
+      <title>Argo CD OpenShift Lab</title>
     </head>
     <body>
-        <div class="box">
-            <h1>Hello from OpenShift!</h1>
-            <h2>NGINX + Argo CD GitOps Lab</h2>
-            <p>Successfully deployed using Argo CD.</p>
-            <p>Environment: OpenShift Lab</p>
-            <p>Managed by: Kubernetes GitOps</p>
-        </div>
+      <h1>Hello from OpenShift!</h1>
+      <h2>Deployed using Argo CD GitOps</h2>
     </body>
     </html>

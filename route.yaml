@@ -3,6 +3,8 @@ kind: Route
 metadata:
   name: nginx-route
   namespace: nginx-argocd
+  annotations:
+    argocd.argoproj.io/sync-wave: "2"
 spec:
   to:
     kind: Service
